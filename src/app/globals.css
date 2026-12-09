@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-poppins), "Poppins", sans-serif;
+  --color-primary: #00B207;
+  --color-primary-soft: #84D187;
+  --color-primary-hard: #2C742F;
+  --color-warning: #FF8A00;
+  --color-danger: #EA4B48;
+  --color-gray-900: #1A1A1A;
+  --color-gray-800: #333333;
+  --color-gray-700: #4D4D4D;
+  --color-gray-600: #666666;
+  --color-gray-500: #808080;
+  --color-gray-400: #999999;
+  --color-gray-300: #B3B3B3;
+  --color-gray-200: #CCCCCC;
+  --color-gray-100: #E6E6E6;
+  --color-gray-50: #F2F2F2;
+}
+
+body {
+  font-family: var(--font-poppins), "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #1A1A1A;
+}
+
+/* Custom container matching Figma 1320px grid */
+.ecobazar-container {
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 1360px) {
+  .ecobazar-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
